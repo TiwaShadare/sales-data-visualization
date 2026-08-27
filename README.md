@@ -1,3 +1,4 @@
+<img width="800" height="500" alt="monthly_sales" src="https://github.com/user-attachments/assets/62d0682f-4caa-45ea-a9e4-eaad6abb68cc" />
 # sales-data-visualization
 CIDM 6312: Python data visualization project analyzing sales trends by month, product category, and region.
 # Sales Data Visualization Project
@@ -41,7 +42,8 @@ The dataset contains fictional sales information organized by:
 
 The line chart demonstrates how total sales change over time and allows trends between January and June to be identified.
 
-![Monthly Sales](monthly_sales.png)
+<img width="800" height="500" alt="monthly_sales" src="https://github.com/user-attachments/assets/d728f5a7-3bee-4c02-9fb4-45566272688e" />
+
 
 ### Sales by Product Category
 
