@@ -1,4 +1,3 @@
-<img width="800" height="500" alt="monthly_sales" src="https://github.com/user-attachments/assets/62d0682f-4caa-45ea-a9e4-eaad6abb68cc" />
 # sales-data-visualization
 CIDM 6312: Python data visualization project analyzing sales trends by month, product category, and region.
 # Sales Data Visualization Project
@@ -49,13 +48,15 @@ The line chart demonstrates how total sales change over time and allows trends b
 
 The bar chart compares total sales across Electronics, Clothing, and Home products.
 
-![Category Sales](category_sales.png)
+<img width="800" height="500" alt="category_sales" src="https://github.com/user-attachments/assets/a82d7127-9519-47dd-9509-99c8f5cd026a" />
+
 
 ### Sales by Region
 
 The regional visualization compares total sales performance between the North, South, and West regions.
 
-![Regional Sales](region_sales.png)
+<img width="800" height="500" alt="region_sales" src="https://github.com/user-attachments/assets/4b13ceab-655c-4727-804e-a3b5e375f79e" />
+
 
 ## Key Insights
 
